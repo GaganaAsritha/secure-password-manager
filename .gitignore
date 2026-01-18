@@ -1,0 +1,6 @@
+#Ignore runtime credential files
+master.key
+credentials.db
+
+#Ignore compiled files
+*.class
